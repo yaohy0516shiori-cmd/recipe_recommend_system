@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+data/detection
+data/index
+data/recipes
+.agents/

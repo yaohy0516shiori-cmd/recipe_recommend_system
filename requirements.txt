@@ -1,0 +1,11 @@
+sentence-transformers
+numpy
+tqdm
+ftfy
+pandas
+python-dotenv
+psycopg[binary]
+pgvector
+fastapi
+uvicorn
+pydantic-settings
